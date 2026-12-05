@@ -51,6 +51,12 @@
         ],        
         "Blockchain": [
             {
+                "name": "Blackcoin-Dev Protocol V4",
+                "description": "Core v30.1.7 implements ML-DSA-44 spending paths for quantum outputs. The protocol defines a separate migration window for legacy outputs.",
+                "link": "https://github.com/Blackcoin-Dev/Blackcoin/blob/a87f7bf139c5e6d7b35d85ada45f94c6b5b0d338/doc/whitepaper-quantum-quasar.md",
+                "date": "11/28/2026"
+            },
+            {
                 "name": "The Quantum Resistant Ledger - QRL",
                 "description": "Private digital monies must be secure against computing advances to achieve longevity. The design and issuance of a cryptocurrency ledger utilising hash-based digital signatures which are resistant to classical and quantum computing attack is presented.",
                 "link": "https://github.com/theQRL/Whitepaper/blob/master/QRL_whitepaper.pdf",
